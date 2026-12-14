@@ -8,6 +8,11 @@ This project follows semantic versioning.
 
 ### Added
 
+- **The plate, `docs/drawings/plate.svg`.** One page that draws the site's parts
+  and how a change travels from the repository to a reader, in the manner of
+  an antique patent drawing, with a numbered key in `docs/drawings/README.md`.
+  Linked from `README.md`. The agent instruction files now also carry the
+  "keep the drawings current" rule (Engineering Constitution 1.57.0, ADR-0008).
 - **`demo.html`, an offline copy of the site.** One self-contained file with
   `site/styles.css`, `site/app.js` and the SVG favicon inlined, so the page
   opens from `file://` with no server or network. A notice at the top labels

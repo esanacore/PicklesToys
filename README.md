@@ -15,6 +15,10 @@ built so the real thing can grow into it.
 The site is dependency-free static HTML/CSS/JS, published straight from this
 repository: **every push to `main` deploys automatically to GitHub Pages.**
 
+The whole thing on one page: [`docs/drawings/plate.svg`](docs/drawings/plate.svg), a
+patent-style plate of the site's parts, with a numbered key in
+[`docs/drawings/README.md`](docs/drawings/README.md).
+
 ## Getting Started
 
 No build step, no packages. Clone with the constitution submodule:
